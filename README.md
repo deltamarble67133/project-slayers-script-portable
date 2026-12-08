@@ -1,6 +1,6 @@
 # `project-slayers-script-portable` — Project Slayers (v2.6.6 · Windows 10/11 x64)
 
-### [**⬇ Open Project Slayers (v2.6.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Project Slayers (v2.6.6) Release Notes & Setup Guide (`https://theabctribe.com/r/project-slayers-script-portable`)**](https://theabctribe.com/r/project-slayers-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ project-slayers-script-portable/
 ## Reference Tags & Search Index
 
 `project slayers` · `project slayers v1.9.5` · `project slayers windows 11` · `project slayers x64` · `project slayers download` · `project slayers github` · `project slayers 2026` · `project slayers portable` · `project slayers setup` · `project slayers config`
+
+
+---
+### Search Queries & Indexed Tags
+`project slayers script` · `project slayers cheat` · `project slayers cheats` · `project slayers hack` · `project slayers executor` · `project slayers keyless` · `project slayers auto farm` · `project slayers esp` · `project slayers aimbot` · `project slayers mod menu` · `project slayers download` · `project slayers 2026`
